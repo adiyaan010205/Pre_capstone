@@ -1,0 +1,23 @@
+dish_name,ingredient_name,quantity_per_100g,category
+Rajma Chawal,Kidney Beans,60,Legumes
+Rajma Chawal,Rice,35,Grains
+Rajma Chawal,Onion,5,Vegetables
+Dal Chawal,Lentils,50,Legumes
+Dal Chawal,Rice,45,Grains
+Dal Chawal,Ghee,5,Fats
+Chicken Curry,Chicken,70,Meat
+Chicken Curry,Onion,15,Vegetables
+Chicken Curry,Tomato,10,Vegetables
+Chicken Curry,Oil,5,Fats
+Paneer Butter Masala,Paneer,60,Dairy
+Paneer Butter Masala,Tomato,20,Vegetables
+Paneer Butter Masala,Onion,10,Vegetables
+Paneer Butter Masala,Butter,10,Fats
+Biryani,Rice,60,Grains
+Biryani,Chicken,30,Meat
+Biryani,Onion,5,Vegetables
+Biryani,Oil,5,Fats
+Palak Paneer,Paneer,50,Dairy
+Palak Paneer,Spinach,40,Vegetables
+Palak Paneer,Onion,5,Vegetables
+Palak Paneer,Oil,5,Fats

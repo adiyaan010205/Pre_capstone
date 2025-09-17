@@ -1,0 +1,148 @@
+dish_name,ingredient_name,quantity_per_100g,category,description
+aloo_gobi,Potato,40,Vegetables,Boiled and spiced potatoes
+aloo_gobi,Cauliflower,50,Vegetables,Fresh cauliflower florets
+aloo_gobi,Onion,5,Vegetables,Finely chopped onions
+aloo_gobi,Tomato,3,Vegetables,Chopped tomatoes
+aloo_gobi,Oil,2,Fats,Cooking oil
+aloo_matar,Potato,45,Vegetables,Boiled potatoes
+aloo_matar,Green Peas,35,Vegetables,Fresh or frozen green peas
+aloo_matar,Onion,10,Vegetables,Finely chopped onions
+aloo_matar,Tomato,5,Vegetables,Chopped tomatoes
+aloo_matar,Oil,3,Fats,Cooking oil
+aloo_matar,Ginger,1,Spices,Fresh ginger paste
+aloo_matar,Garlic,1,Spices,Garlic paste
+aloo_methi,Potato,50,Vegetables,Boiled potatoes
+aloo_methi,Fenugreek Leaves,30,Vegetables,Fresh methi leaves
+aloo_methi,Onion,10,Vegetables,Finely chopped onions
+aloo_methi,Oil,5,Fats,Cooking oil
+aloo_methi,Garlic,2,Spices,Garlic paste
+aloo_methi,Ginger,1,Spices,Ginger paste
+aloo_tikki,Potato,70,Vegetables,Boiled and mashed potatoes
+aloo_tikki,Bread Crumbs,15,Grains,For binding
+aloo_tikki,Onion,10,Vegetables,Finely chopped
+aloo_tikki,Oil,5,Fats,For shallow frying
+biryani,Rice,60,Grains,Basmati rice
+biryani,Chicken,25,Meat,Boneless chicken pieces
+biryani,Onion,8,Vegetables,Sliced onions
+biryani,Yogurt,3,Dairy,For marination
+biryani,Oil,4,Fats,Cooking oil
+biryani,Ginger,1,Spices,Ginger paste
+biryani,Garlic,1,Spices,Garlic paste
+biryani,Garam Masala,1,Spices,Spice blend
+butter_chicken,Chicken,60,Meat,Boneless chicken pieces
+butter_chicken,Tomato,20,Vegetables,Pureed tomatoes
+butter_chicken,Onion,10,Vegetables,Finely chopped
+butter_chicken,Butter,5,Fats,For richness
+butter_chicken,Cream,3,Dairy,Heavy cream
+butter_chicken,Oil,2,Fats,Cooking oil
+butter_chicken,Ginger,1,Spices,Ginger paste
+butter_chicken,Garlic,1,Spices,Garlic paste
+chana_masala,Chickpeas,60,Legumes,Boiled chickpeas
+chana_masala,Onion,15,Vegetables,Finely chopped
+chana_masala,Tomato,15,Vegetables,Chopped tomatoes
+chana_masala,Oil,5,Fats,Cooking oil
+chana_masala,Ginger,2,Spices,Ginger paste
+chana_masala,Garlic,2,Spices,Garlic paste
+chana_masala,Garam Masala,1,Spices,Spice blend
+chapati,Wheat Flour,85,Grains,Whole wheat flour
+chapati,Water,15,Liquids,For kneading
+dal_makhani,Black Lentils,50,Legumes,Whole black urad dal
+dal_makhani,Red Kidney Beans,20,Legumes,Rajma beans
+dal_makhani,Onion,10,Vegetables,Finely chopped
+dal_makhani,Tomato,10,Vegetables,Chopped tomatoes
+dal_makhani,Butter,5,Fats,For richness
+dal_makhani,Cream,3,Dairy,Heavy cream
+dal_makhani,Oil,2,Fats,Cooking oil
+dal_makhani,Ginger,1,Spices,Ginger paste
+dal_makhani,Garlic,1,Spices,Garlic paste
+dal_tadka,Yellow Lentils,60,Legumes,Toor dal
+dal_tadka,Onion,15,Vegetables,Finely chopped
+dal_tadka,Tomato,10,Vegetables,Chopped tomatoes
+dal_tadka,Oil,8,Fats,For tempering
+dal_tadka,Ginger,2,Spices,Ginger paste
+dal_tadka,Garlic,2,Spices,Garlic paste
+dal_tadka,Cumin,1,Spices,For tempering
+dum_aloo,Potato,70,Vegetables,Baby potatoes
+dum_aloo,Onion,15,Vegetables,Finely chopped
+dum_aloo,Tomato,10,Vegetables,Chopped tomatoes
+dum_aloo,Yogurt,3,Dairy,For marination
+dum_aloo,Oil,2,Fats,Cooking oil
+dum_aloo,Ginger,1,Spices,Ginger paste
+dum_aloo,Garlic,1,Spices,Garlic paste
+gajar_ka_halwa,Carrot,60,Vegetables,Grated carrots
+gajar_ka_halwa,Milk,25,Dairy,Full fat milk
+gajar_ka_halwa,Sugar,10,Sweeteners,Granulated sugar
+gajar_ka_halwa,Ghee,5,Fats,Clarified butter
+gulab_jamun,Khoya,60,Dairy,Dried milk solids
+gulab_jamun,Flour,25,Grains,All purpose flour
+gulab_jamun,Sugar,10,Sweeteners,For syrup
+gulab_jamun,Ghee,5,Fats,For frying
+jalebi,Flour,60,Grains,All purpose flour
+jalebi,Sugar,25,Sweeteners,For syrup
+jalebi,Yogurt,10,Dairy,For fermentation
+jalebi,Oil,5,Fats,For deep frying
+kadai_paneer,Paneer,60,Dairy,Cottage cheese cubes
+kadai_paneer,Onion,15,Vegetables,Sliced onions
+kadai_paneer,Tomato,15,Vegetables,Chopped tomatoes
+kadai_paneer,Capsicum,5,Vegetables,Bell peppers
+kadai_paneer,Oil,5,Fats,Cooking oil
+kadai_paneer,Ginger,1,Spices,Ginger paste
+kadai_paneer,Garlic,1,Spices,Garlic paste
+kadai_paneer,Garam Masala,1,Spices,Spice blend
+kadhi_pakoda,Yogurt,50,Dairy,Whisked yogurt
+kadhi_pakoda,Besan,25,Grains,Gram flour
+kadhi_pakoda,Onion,10,Vegetables,Finely chopped
+kadai_pakoda,Oil,8,Fats,For pakodas and cooking
+kadhi_pakoda,Ginger,1,Spices,Ginger paste
+kadhi_pakoda,Garlic,1,Spices,Garlic paste
+kadhi_pakoda,Cumin,1,Spices,For tempering
+lassi,Yogurt,80,Dairy,Thick yogurt
+lassi,Sugar,15,Sweeteners,Granulated sugar
+lassi,Water,5,Liquids,For consistency
+lassi,Cardamom,1,Spices,For flavor
+naan,Wheat Flour,70,Grains,All purpose flour
+naan,Yogurt,15,Dairy,For softness
+naan,Oil,10,Fats,For brushing
+naan,Yeast,2,Leavening,For rising
+naan,Water,3,Liquids,For kneading
+navrattan_korma,Mixed Vegetables,50,Vegetables,Assorted vegetables
+navrattan_korma,Paneer,20,Dairy,Cottage cheese
+navrattan_korma,Onion,15,Vegetables,Finely chopped
+navrattan_korma,Tomato,10,Vegetables,Chopped tomatoes
+navrattan_korma,Cream,3,Dairy,Heavy cream
+navrattan_korma,Oil,2,Fats,Cooking oil
+navrattan_korma,Ginger,1,Spices,Ginger paste
+navrattan_korma,Garlic,1,Spices,Garlic paste
+palak_paneer,Spinach,50,Vegetables,Fresh spinach leaves
+palak_paneer,Paneer,35,Dairy,Cottage cheese cubes
+palak_paneer,Onion,10,Vegetables,Finely chopped
+palak_paneer,Oil,3,Fats,Cooking oil
+palak_paneer,Ginger,1,Spices,Ginger paste
+palak_paneer,Garlic,1,Spices,Garlic paste
+paneer_butter_masala,Paneer,50,Dairy,Cottage cheese cubes
+paneer_butter_masala,Tomato,30,Vegetables,Pureed tomatoes
+paneer_butter_masala,Onion,10,Vegetables,Finely chopped
+paneer_butter_masala,Butter,5,Fats,For richness
+paneer_butter_masala,Cream,3,Dairy,Heavy cream
+paneer_butter_masala,Oil,2,Fats,Cooking oil
+paneer_butter_masala,Ginger,1,Spices,Ginger paste
+paneer_butter_masala,Garlic,1,Spices,Garlic paste
+poha,Rice Flakes,70,Grains,Flattened rice
+poha,Onion,15,Vegetables,Finely chopped
+poha,Potato,10,Vegetables,Boiled and diced
+poha,Oil,3,Fats,Cooking oil
+poha,Turmeric,1,Spices,For color
+poha,Cumin,1,Spices,For tempering
+ras_malai,Chenna,60,Dairy,Fresh cottage cheese
+ras_malai,Milk,30,Dairy,Sweetened milk
+ras_malai,Sugar,8,Sweeteners,For sweetness
+ras_malai,Cardamom,1,Spices,For flavor
+ras_malai,Saffron,1,Spices,For color
+rasgulla,Chenna,70,Dairy,Fresh cottage cheese
+rasgulla,Sugar,25,Sweeteners,For syrup
+rasgulla,Water,5,Liquids,For syrup
+rasgulla,Cardamom,1,Spices,For flavor
+shrikhand,Yogurt,85,Dairy,Hung curd
+shrikhand,Sugar,12,Sweeteners,Powdered sugar
+shrikhand,Cardamom,2,Spices,For flavor
+shrikhand,Saffron,1,Spices,For color
