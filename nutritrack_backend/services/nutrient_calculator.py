@@ -61,18 +61,13 @@ class NutrientCalculator:
         if self.anuvaad_data is None:
             return
         
-        # Common nutrient column patterns
-        nutrient_patterns = [
-            'energy', 'protein', 'fat', 'carb', 'fiber', 'sugar',
-            'calcium', 'iron', 'magnesium', 'phosphorus', 'potassium',
-            'sodium', 'zinc', 'vitamin', 'thiamine', 'riboflavin',
-            'niacin', 'folate', 'vitamin_c', 'vitamin_a', 'vitamin_e'
-        ]
+        # Exclude non-nutrient columns
+        exclude_columns = ['food_code', 'food_name', 'primarysource', 'servings_unit']
         
+        # Include all columns that contain nutrient data (energy, protein, vitamins, minerals, etc.)
         self.nutrient_columns = []
         for col in self.anuvaad_data.columns:
-            col_lower = col.lower()
-            if any(pattern in col_lower for pattern in nutrient_patterns):
+            if col not in exclude_columns and not col.startswith('unit_serving_'):
                 self.nutrient_columns.append(col)
         
         logger.info(f"Identified {len(self.nutrient_columns)} nutrient columns")
@@ -94,14 +89,14 @@ class NutrientCalculator:
         try:
             # Try exact match first
             exact_match = self.anuvaad_data[
-                self.anuvaad_data['Food Name'].str.lower() == ingredient_name.lower()
+                self.anuvaad_data['food_name'].str.lower() == ingredient_name.lower()
             ]
             if not exact_match.empty:
                 return exact_match.iloc[0]
             
             # Try partial match
             partial_match = self.anuvaad_data[
-                self.anuvaad_data['Food Name'].str.lower().str.contains(
+                self.anuvaad_data['food_name'].str.lower().str.contains(
                     ingredient_name.lower(), na=False
                 )
             ]
@@ -110,7 +105,7 @@ class NutrientCalculator:
             
             # Try alternative name matching
             alt_match = self.anuvaad_data[
-                self.anuvaad_data['Food Name'].str.lower().str.contains(
+                self.anuvaad_data['food_name'].str.lower().str.contains(
                     self._get_alternative_names(ingredient_name), na=False
                 )
             ]
@@ -240,7 +235,7 @@ class NutrientCalculator:
             return []
         
         try:
-            foods = self.anuvaad_data['Food Name'].dropna().tolist()
+            foods = self.anuvaad_data['food_name'].dropna().tolist()
             return sorted(foods)
         except Exception as e:
             logger.error(f"Error getting available foods: {str(e)}")
@@ -254,7 +249,7 @@ class NutrientCalculator:
             return {}
         
         nutrient_info = {
-            'food_name': food_item.get('Food Name', food_name),
+            'food_name': food_item.get('food_name', food_name),
             'nutrients': {}
         }
         
